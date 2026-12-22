@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALEX21 // Data Engineer × Venture Capital</title>
+  <meta name="description" content="8-bit homepage of Alex21 — data engineer, venture capital analyst and startup advisor. Pipelines, due diligence and everything in between.">
+  <meta name="theme-color" content="#070617">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <noscript>
+    <style>
+      .bar__fill { transform: scaleX(1) !important; }
+      .reveal { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <!-- Decorative layers -->
+  <div class="stars" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="crt" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="logo" href="#top" aria-label="Alex21 — back to top">
+        <span class="logo__coin" aria-hidden="true"></span>
+        ALEX21<span class="logo__ext">.DEV</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="siteNav" aria-label="Main navigation">
+        <a href="#about">ABOUT</a>
+        <a href="#what">WHAT I DO</a>
+        <a href="#skills">SKILLS</a>
+        <a href="#quests">QUEST LOG</a>
+        <a href="#contact" class="nav__cta">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero wrap" aria-labelledby="heroTitle">
+      <div class="hero__copy">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>PLAYER 1 READY</p>
+
+        <h1 class="hero__title" id="heroTitle">ALEX21</h1>
+
+        <p class="hero__role" aria-label="Data Engineer, Venture Capital, Pipeline Architect, Startup Advisor">
+          &gt;&nbsp;<span id="roleText">DATA ENGINEER</span><span class="caret" aria-hidden="true">▮</span>
+        </p>
+
+        <p class="hero__lead">
+          I build <strong>data platforms that don’t break</strong> — and help venture teams back
+          startups that won’t either. Part data engineer, part VC, fully caffeinated.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#about" class="btn btn--primary">PRESS START <span aria-hidden="true">▸</span></a>
+          <a href="#contact" class="btn btn--ghost">INSERT COIN <span aria-hidden="true">▸</span></a>
+        </div>
+
+        <ul class="hero__tags" aria-label="Highlights">
+          <li>DATA PIPELINES</li>
+          <li>VENTURE CAPITAL</li>
+          <li>STARTUP ADVISORY</li>
+        </ul>
+      </div>
+
+      <div class="hero__stage">
+        <div class="cabinet reveal">
+          <div class="cabinet__bar">
+            <span>P1 // PROFILE.SAV</span>
+            <span class="led" aria-hidden="true"></span>
+          </div>
+          <div class="cabinet__screen">
+            <div id="pixelAvatar" class="pixel-avatar" role="img" aria-label="Pixel art portrait of Alex21 in a blue hoodie and neon glasses"></div>
+          </div>
+          <div class="cabinet__plate">
+            <strong>ALEX21</strong>
+            <span>LVL 27 · DATA + CAPITAL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats wrap" aria-label="Quick stats">
+      <div class="stat reveal" data-delay="0">
+        <p class="stat__value"><span class="stat__num" data-count="6">6</span><span class="stat__suffix">+</span></p>
+        <p class="stat__label">YEARS IN DATA</p>
+      </div>
+      <div class="stat reveal" data-delay="1">
+        <p class="stat__value"><span class="stat__num" data-count="50">50</span><span class="stat__suffix">+</span></p>
+        <p class="stat__label">PIPELINES SHIPPED</p>
+      </div>
+      <div class="stat reveal" data-delay="2">
+        <p class="stat__value"><span class="stat__num" data-count="30">30</span><span class="stat__suffix">+</span></p>
+        <p class="stat__label">DEALS SCREENED</p>
+      </div>
+      <div class="stat reveal" data-delay="3">
+        <p class="stat__value"><span class="stat__num" data-count="100">100</span><span class="stat__suffix">%</span></p>
+        <p class="stat__label">CURIOUS BY DEFAULT</p>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section wrap" aria-labelledby="aboutTitle">
+      <header class="sec-head reveal">
+        <span class="sec-num">01</span>
+        <h2 id="aboutTitle">ABOUT.PLAYER</h2>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </header>
+
+      <div class="about-grid">
+        <div class="panel panel--player reveal">
+          <div class="panel__title">CHARACTER SHEET</div>
+          <dl class="sheet">
+            <div><dt>NAME</dt><dd>Alex21</dd></div>
+            <div><dt>CLASS</dt><dd>Data Engineer / VC</dd></div>
+            <div><dt>GUILD</dt><dd>Data × Capital</dd></div>
+            <div><dt>SKILL TREE</dt><dd>Pipelines · Diligence · Strategy</dd></div>
+            <div><dt>STATUS</dt><dd><span class="status-dot" aria-hidden="true"></span>OPEN TO COLLABS</dd></div>
+          </dl>
+        </div>
+
+        <div class="about-copy reveal" data-delay="1">
+          <p>
+            Hey, I’m <strong>Alex</strong> — a data engineer who enjoys problems that don’t fit
+            neatly in a spreadsheet (yet). I design the plumbing behind modern data teams:
+            ingestion, modeling, orchestration and observability that actually holds up in production.
+          </p>
+          <p>
+            On the other side of the table, I work with <strong>venture capital</strong> — sourcing
+            early-stage deals, running technical due diligence, and helping investors separate
+            what’s real from what’s just a very nice pitch deck.
+          </p>
+          <p>
+            Whether I’m debugging a pipeline at 2 a.m. or pressure-testing a founder’s data moat,
+            I care about the same thing: <strong>turning messy inputs into confident decisions.</strong>
+          </p>
+
+          <div class="now-playing">
+            <span class="now-playing__label">NOW PLAYING</span>
+            <div class="now-playing__track">
+              <span>BUILDING DATA PLATFORMS</span>
+              <span aria-hidden="true">·</span>
+              <span>BACKING TECHNICAL FOUNDERS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT I DO ============ -->
+    <section id="what" class="section wrap" aria-labelledby="whatTitle">
+      <header class="sec-head reveal">
+        <span class="sec-num">02</span>
+        <h2 id="whatTitle">CHOOSE YOUR CLASS</h2>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </header>
+
+      <div class="cards">
+        <article class="card card--cyan reveal" data-delay="0">
+          <div class="card__head">
+            <div class="card__icon" aria-hidden="true">DB</div>
+            <div>
+              <h3>DATA ENGINEER</h3>
+              <p class="card__tag">CLASS: BUILDER</p>
+            </div>
+          </div>
+          <div class="card__body">
+            <p>Reliable data platforms, from raw event to trusted metric.</p>
+            <ul>
+              <li>Batch &amp; streaming pipelines with Airflow, Spark and Kafka</li>
+              <li>Analytics engineering with dbt and modern warehouses</li>
+              <li>Data quality, lineage, observability and cloud cost tuning</li>
+            </ul>
+          </div>
+          <div class="card__foot">
+            <span>OUTPUT: TRUSTED DATA</span>
+            <span aria-label="Difficulty 4 out of 5">DIFFICULTY ▮▮▮▮▯</span>
+          </div>
+        </article>
+
+        <article class="card card--yellow reveal" data-delay="1">
+          <div class="card__head">
+            <div class="card__icon" aria-hidden="true">VC</div>
+            <div>
+              <h3>VENTURE CAPITAL</h3>
+              <p class="card__tag">CLASS: INVESTOR</p>
+            </div>
+          </div>
+          <div class="card__body">
+            <p>Technical diligence and data-driven conviction for early-stage funds.</p>
+            <ul>
+              <li>Sourcing and screening pre-seed / seed opportunities</li>
+              <li>Technical due diligence on product and data moats</li>
+              <li>Market maps, deal memos and investment models</li>
+            </ul>
+          </div>
+          <div class="card__foot">
+            <span>OUTPUT: HIGHER CONVICTION</span>
+            <span aria-label="Difficulty 4 out of 5">DIFFICULTY ▮▮▮▮▯</span>
+          </div>
+        </article>
+
+        <article class="card card--pink reveal" data-delay="2">
+          <div class="card__head">
+            <div class="card__icon" aria-hidden="true">AD</div>
+            <div>
+              <h3>ADVISOR / BUILDER</h3>
+              <p class="card__tag">CLASS: ALLY</p>
+            </div>
+          </div>
+          <div class="card__body">
+            <p>Hands-on data leadership for startups that need traction, not tool sprawl.</p>
+            <ul>
+              <li>Zero-to-one data stack and hiring roadmap</li>
+              <li>Investor-ready KPI trees and dashboards</li>
+              <li>AI / LLM data readiness and pragmatic automation</li>
+            </ul>
+          </div>
+          <div class="card__foot">
+            <span>OUTPUT: FASTER LEARNING LOOPS</span>
+            <span aria-label="Difficulty 3 out of 5">DIFFICULTY ▮▮▮▯▯</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section wrap" aria-labelledby="skillsTitle">
+      <header class="sec-head reveal">
+        <span class="sec-num">03</span>
+        <h2 id="skillsTitle">SKILL TREE</h2>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </header>
+
+      <div class="skills-grid">
+        <div class="panel skill-panel skill-panel--cyan reveal">
+          <div class="panel__title"><span>DATA ENGINEERING</span><span>XP 92%</span></div>
+          <div class="skill-list">
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">PYTHON</span><span class="skill__val">95</span></div>
+              <div class="bar" role="progressbar" aria-label="Python" aria-valuemin="0" aria-valuemax="100" aria-valuenow="95"><span class="bar__fill" style="--level:95%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">SQL &amp; DATA MODELING</span><span class="skill__val">95</span></div>
+              <div class="bar" role="progressbar" aria-label="SQL and data modeling" aria-valuemin="0" aria-valuemax="100" aria-valuenow="95"><span class="bar__fill" style="--level:95%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">APACHE SPARK</span><span class="skill__val">88</span></div>
+              <div class="bar" role="progressbar" aria-label="Apache Spark" aria-valuemin="0" aria-valuemax="100" aria-valuenow="88"><span class="bar__fill" style="--level:88%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">AIRFLOW / ORCHESTRATION</span><span class="skill__val">90</span></div>
+              <div class="bar" role="progressbar" aria-label="Airflow and orchestration" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"><span class="bar__fill" style="--level:90%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">DBT / ANALYTICS ENGINEERING</span><span class="skill__val">90</span></div>
+              <div class="bar" role="progressbar" aria-label="dbt and analytics engineering" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"><span class="bar__fill" style="--level:90%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">KAFKA / STREAMING</span><span class="skill__val">82</span></div>
+              <div class="bar" role="progressbar" aria-label="Kafka and streaming" aria-valuemin="0" aria-valuemax="100" aria-valuenow="82"><span class="bar__fill" style="--level:82%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">CLOUD (AWS · GCP)</span><span class="skill__val">86</span></div>
+              <div class="bar" role="progressbar" aria-label="Cloud platforms AWS and GCP" aria-valuemin="0" aria-valuemax="100" aria-valuenow="86"><span class="bar__fill" style="--level:86%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">DOCKER / KUBERNETES</span><span class="skill__val">80</span></div>
+              <div class="bar" role="progressbar" aria-label="Docker and Kubernetes" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80"><span class="bar__fill" style="--level:80%"></span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel skill-panel skill-panel--yellow reveal" data-delay="1">
+          <div class="panel__title"><span>VENTURE CAPITAL</span><span>XP 87%</span></div>
+          <div class="skill-list">
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">TECHNICAL DUE DILIGENCE</span><span class="skill__val">92</span></div>
+              <div class="bar" role="progressbar" aria-label="Technical due diligence" aria-valuemin="0" aria-valuemax="100" aria-valuenow="92"><span class="bar__fill" style="--level:92%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">INVESTMENT MEMOS</span><span class="skill__val">90</span></div>
+              <div class="bar" role="progressbar" aria-label="Investment memos" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"><span class="bar__fill" style="--level:90%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">MARKET SIZING &amp; MAPPING</span><span class="skill__val">88</span></div>
+              <div class="bar" role="progressbar" aria-label="Market sizing and mapping" aria-valuemin="0" aria-valuemax="100" aria-valuenow="88"><span class="bar__fill" style="--level:88%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">DEAL SOURCING &amp; SCREENING</span><span class="skill__val">86</span></div>
+              <div class="bar" role="progressbar" aria-label="Deal sourcing and screening" aria-valuemin="0" aria-valuemax="100" aria-valuenow="86"><span class="bar__fill" style="--level:86%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">PORTFOLIO DATA SUPPORT</span><span class="skill__val">84</span></div>
+              <div class="bar" role="progressbar" aria-label="Portfolio data support" aria-valuemin="0" aria-valuemax="100" aria-valuenow="84"><span class="bar__fill" style="--level:84%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">FINANCIAL MODELING</span><span class="skill__val">82</span></div>
+              <div class="bar" role="progressbar" aria-label="Financial modeling" aria-valuemin="0" aria-valuemax="100" aria-valuenow="82"><span class="bar__fill" style="--level:82%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">DATA MOAT ANALYSIS</span><span class="skill__val">90</span></div>
+              <div class="bar" role="progressbar" aria-label="Data moat analysis" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"><span class="bar__fill" style="--level:90%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">FOUNDER COACHING</span><span class="skill__val">85</span></div>
+              <div class="bar" role="progressbar" aria-label="Founder coaching" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85"><span class="bar__fill" style="--level:85%"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel toolkit reveal">
+        <div class="panel__title"><span>INVENTORY // TOOLKIT</span><span>+99 ITEMS</span></div>
+        <ul class="chips" aria-label="Tools and methods">
+          <li class="chip">PYTHON</li>
+          <li class="chip">SQL</li>
+          <li class="chip">SPARK</li>
+          <li class="chip">AIRFLOW</li>
+          <li class="chip">DBT</li>
+          <li class="chip">KAFKA</li>
+          <li class="chip">SNOWFLAKE</li>
+          <li class="chip">BIGQUERY</li>
+          <li class="chip">POSTGRES</li>
+          <li class="chip">AWS</li>
+          <li class="chip">GCP</li>
+          <li class="chip">DOCKER</li>
+          <li class="chip">KUBERNETES</li>
+          <li class="chip">TERRAFORM</li>
+          <li class="chip">DAGSTER</li>
+          <li class="chip">LLM / RAG</li>
+          <li class="chip">DUE DILIGENCE</li>
+          <li class="chip">DEAL MEMOS</li>
+          <li class="chip">MARKET MAPS</li>
+          <li class="chip">FINANCIAL MODELS</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ QUEST LOG ============ -->
+    <section id="quests" class="section wrap" aria-labelledby="questsTitle">
+      <header class="sec-head reveal">
+        <span class="sec-num">04</span>
+        <h2 id="questsTitle">QUEST LOG</h2>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </header>
+
+      <ol class="quests">
+        <li class="quest quest--green reveal" data-delay="0">
+          <div class="quest__node" aria-hidden="true">01</div>
+          <div class="quest__card">
+            <div class="quest__meta">
+              <span class="quest__badge">NOW</span>
+              <span class="quest__when">MAIN QUEST · ACTIVE</span>
+            </div>
+            <h3>DATA ENGINEER // BUILDING THE PIPES</h3>
+            <p>Designing and shipping end-to-end data platforms: ingestion, transformation, orchestration and observability. If a dashboard is trusted at 9 a.m. on Monday, my job is done.</p>
+          </div>
+        </li>
+
+        <li class="quest quest--yellow reveal" data-delay="1">
+          <div class="quest__node" aria-hidden="true">02</div>
+          <div class="quest__card">
+            <div class="quest__meta">
+              <span class="quest__badge">SIDE QUEST</span>
+              <span class="quest__when">VENTURE CAPITAL · ONGOING</span>
+            </div>
+            <h3>VENTURE CAPITAL // SCOUTING &amp; DILIGENCE</h3>
+            <p>Screening pre-seed and seed-stage startups, pressure-testing technical claims, mapping markets and turning messy information into clear, defensible investment memos.</p>
+          </div>
+        </li>
+
+        <li class="quest quest--cyan reveal" data-delay="2">
+          <div class="quest__node" aria-hidden="true">03</div>
+          <div class="quest__card">
+            <div class="quest__meta">
+              <span class="quest__badge">PREV</span>
+              <span class="quest__when">ANALYTICS ENGINEER</span>
+            </div>
+            <h3>FROM SPREADSHEETS TO SYSTEMS</h3>
+            <p>Replaced fragile manual reporting with modeled warehouses, tested transformations and self-serve dashboards. Learned that the hardest part of data is rarely the tooling — it’s the trust.</p>
+          </div>
+        </li>
+
+        <li class="quest quest--pink reveal" data-delay="3">
+          <div class="quest__node" aria-hidden="true">04</div>
+          <div class="quest__card">
+            <div class="quest__meta">
+              <span class="quest__badge">ORIGIN</span>
+              <span class="quest__when">PLAYER 1 ENTERS THE GAME</span>
+            </div>
+            <h3>FIRST LINE OF CODE</h3>
+            <p>Started with curiosity, a terminal and far too much coffee. Broke things, fixed them, asked “why does this number not match?” one too many times — and never stopped.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section wrap" aria-labelledby="contactTitle">
+      <header class="sec-head reveal">
+        <span class="sec-num">05</span>
+        <h2 id="contactTitle">CONTACT.SYS</h2>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </header>
+
+      <div class="contact-panel reveal">
+        <p class="eyebrow eyebrow--center"><span class="dot" aria-hidden="true"></span>READY PLAYER TWO?</p>
+        <h2>LET’S BUILD SOMETHING LEGENDARY</h2>
+        <p class="contact__lead">
+          Got a gnarly data problem, a deal that needs a technical eye, or an idea that deserves
+          a proper pipeline? My inbox is open.
+        </p>
+
+        <div class="contact__actions">
+          <a class="btn btn--primary" href="mailto:hello@alex21.dev">EMAIL ME <span aria-hidden="true">▸</span></a>
+          <button class="btn btn--ghost" id="copyEmail" type="button" data-email="hello@alex21.dev">COPY EMAIL</button>
+        </div>
+
+        <ul class="socials" aria-label="Social links">
+          <li><a href="https://github.com/alex21" target="_blank" rel="noopener noreferrer">GITHUB</a></li>
+          <li><a href="https://www.linkedin.com/in/alex21" target="_blank" rel="noopener noreferrer">LINKEDIN</a></li>
+          <li><a href="https://x.com/alex21" target="_blank" rel="noopener noreferrer">X / TWITTER</a></li>
+        </ul>
+
+        <p class="contact__note">AVG. RESPONSE TIME: &lt; 48H · OPEN TO PROJECTS, ADVISORY &amp; GOOD COFFEE</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p>© <span id="year">2026</span> ALEX21 · ALL PIXELS RESERVED</p>
+      <p>MADE WITH ♥, CAFFEINE &amp; CLEAN CODE · <a href="#top">▲ TOP</a></p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
