@@ -54,10 +54,10 @@
   /* ---------- Role typewriter ---------- */
   const roles = [
     'DATA ENGINEER',
-    'VENTURE CAPITAL',
+    'LINUX ADMINISTRATOR',
     'PIPELINE ARCHITECT',
-    'STARTUP ADVISOR',
-    'DEAL FLOW NERD'
+    'AUTOMATION NERD',
+    'MENTOR'
   ];
   const roleEl = $('#roleText');
 
