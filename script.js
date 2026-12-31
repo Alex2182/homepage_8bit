@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ALEX21 // 8-BIT HOMEPAGE — interactions
+   АЛЕКСЕЙ БОНИН // 8-BIT HOMEPAGE — interactions
    ========================================================================== */
 (() => {
   'use strict';
@@ -54,10 +54,10 @@
   /* ---------- Role typewriter ---------- */
   const roles = [
     'DATA ENGINEER',
-    'LINUX ADMINISTRATOR',
-    'PIPELINE ARCHITECT',
-    'AUTOMATION NERD',
-    'MENTOR'
+    'DWH НА CLICKHOUSE',
+    'ETL / ELT ИНЖЕНЕР',
+    'LINUX-АДМИНИСТРАТОР',
+    'НАСТАВНИК'
   ];
   const roleEl = $('#roleText');
 
@@ -270,7 +270,7 @@
         helper.remove();
       }
 
-      showToast(copied ? 'EMAIL COPIED TO CLIPBOARD!' : `EMAIL: ${email}`);
+      showToast(copied ? 'EMAIL СКОПИРОВАН В БУФЕР!' : `EMAIL: ${email}`);
     });
   }
 
@@ -325,7 +325,7 @@
       if (konamiIndex === KONAMI.length) {
         konamiIndex = 0;
         const active = document.body.classList.toggle('cheat');
-        showToast(active ? 'CHEAT ACTIVATED: RAINBOW MODE' : 'CHEAT DEACTIVATED');
+        showToast(active ? 'ЧИТ-КОД АКТИВИРОВАН: РАДУЖНЫЙ РЕЖИМ' : 'ЧИТ-КОД ВЫКЛЮЧЕН');
       }
     } else {
       konamiIndex = key === KONAMI[0] ? 1 : 0;

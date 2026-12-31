@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ALEX21 // Data Engineer × Linux Admin</title>
-  <meta name="description" content="8-bit homepage of Alex21 — data engineer, Linux administrator and mentor. Pipelines, servers, automation and everything in between.">
+  <title>Алексей Бонин // Data Engineer · DWH · Linux</title>
+  <meta name="description" content="Алексей Бонин — инженер данных из Твери. Проектирую DWH на ClickHouse и PostgreSQL, строю ETL/ELT-потоки в Airflow, отвечаю за Data Quality и Linux-инфраструктуру. 20+ лет в IT.">
   <meta name="theme-color" content="#070617">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Press+Start+2P&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script>document.documentElement.classList.add('js');</script>
   <noscript>
@@ -25,22 +25,21 @@
 
   <header class="topbar">
     <div class="wrap topbar__inner">
-      <a class="logo" href="#top" aria-label="Alex21 — back to top">
+      <a class="logo" href="#top" aria-label="Алексей Бонин — наверх">
         <span class="logo__coin" aria-hidden="true"></span>
-        ALEX21<span class="logo__ext">.DEV</span>
+        BONIN<span class="logo__ext">.DEV</span>
       </a>
 
-      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation menu">
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Открыть меню">
         <span></span><span></span><span></span>
       </button>
 
-      <nav class="nav" id="siteNav" aria-label="Main navigation">
-        <a href="#about">ABOUT</a>
-        <a href="#what">WHAT I DO</a>
-        <a href="#skills">SKILLS</a>
-        <a href="#mentoring">MENTORING</a>
-        <a href="#quests">QUEST LOG</a>
-        <a href="#contact" class="nav__cta">CONTACT</a>
+      <nav class="nav" id="siteNav" aria-label="Основная навигация">
+        <a href="#about">ОБО МНЕ</a>
+        <a href="#skills">НАВЫКИ</a>
+        <a href="#mentoring">МЕНТОРСТВО</a>
+        <a href="#quests">ОПЫТ</a>
+        <a href="#contact" class="nav__cta">КОНТАКТЫ</a>
       </nav>
     </div>
   </header>
@@ -49,29 +48,29 @@
     <!-- ============ HERO ============ -->
     <section class="hero wrap" aria-labelledby="heroTitle">
       <div class="hero__copy">
-        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>PLAYER 1 READY</p>
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>PLAYER 1 READY // ОТКРЫТ К ПРЕДЛОЖЕНИЯМ</p>
 
-        <h1 class="hero__title" id="heroTitle">ALEX21</h1>
+        <h1 class="hero__title" id="heroTitle"><span>АЛЕКСЕЙ</span><span>БОНИН</span></h1>
 
-        <p class="hero__role" aria-label="Data Engineer, Linux Administrator, Pipeline Architect, Automation Nerd, Mentor">
+        <p class="hero__role" aria-label="Data Engineer, инженер DWH, ETL/ELT инженер, Linux-администратор, наставник">
           &gt;&nbsp;<span id="roleText">DATA ENGINEER</span><span class="caret" aria-hidden="true">▮</span>
         </p>
 
         <p class="hero__lead">
-          I build <strong>data platforms that don’t break</strong> — and keep the Linux systems
-          underneath them fast, secure and boring. Part data engineer, part sysadmin,
-          fully caffeinated.
+          Проектирую <strong>хранилища данных</strong> на ClickHouse и PostgreSQL, строю ETL/ELT-потоки
+          в Airflow и поддерживаю <strong>Linux-инфраструктуру</strong>, на которой всё это работает.
+          20+ лет в IT — от защиты информации и телекома до инженерии данных.
         </p>
 
         <div class="hero__actions">
-          <a href="#about" class="btn btn--primary">PRESS START <span aria-hidden="true">▸</span></a>
-          <a href="#contact" class="btn btn--ghost">INSERT COIN <span aria-hidden="true">▸</span></a>
+          <a href="#about" class="btn btn--primary">НАЧАТЬ ИГРУ <span aria-hidden="true">▸</span></a>
+          <a href="#contact" class="btn btn--ghost">НАПИСАТЬ <span aria-hidden="true">▸</span></a>
         </div>
 
-        <ul class="hero__tags" aria-label="Highlights">
-          <li>DATA PIPELINES</li>
-          <li>LINUX ADMINISTRATION</li>
-          <li>DATA &amp; LINUX MENTORING</li>
+        <ul class="hero__tags" aria-label="Ключевые технологии">
+          <li>DWH · CLICKHOUSE</li>
+          <li>ETL / ELT · AIRFLOW</li>
+          <li>LINUX · PYTHON</li>
         </ul>
       </div>
 
@@ -82,33 +81,33 @@
             <span class="led" aria-hidden="true"></span>
           </div>
           <div class="cabinet__screen">
-            <div id="pixelAvatar" class="pixel-avatar" role="img" aria-label="Pixel art portrait of Alex21 in a blue hoodie and neon glasses"></div>
+            <div id="pixelAvatar" class="pixel-avatar" role="img" aria-label="Пиксельный портрет Алексея Бонина в синей толстовке и неоновых очках"></div>
           </div>
           <div class="cabinet__plate">
-            <strong>ALEX21</strong>
-            <span>LVL 27 · DATA + LINUX</span>
+            <strong>АЛЕКСЕЙ БОНИН</strong>
+            <span>DATA ENGINEER · ТВЕРЬ</span>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ============ STATS ============ -->
-    <section class="stats wrap" aria-label="Quick stats">
+    <section class="stats wrap" aria-label="Кратко в цифрах">
       <div class="stat reveal" data-delay="0">
-        <p class="stat__value"><span class="stat__num" data-count="6">6</span><span class="stat__suffix">+</span></p>
-        <p class="stat__label">YEARS IN DATA</p>
+        <p class="stat__value"><span class="stat__num" data-count="20">20</span><span class="stat__suffix">+</span></p>
+        <p class="stat__label">ЛЕТ В IT</p>
       </div>
       <div class="stat reveal" data-delay="1">
-        <p class="stat__value"><span class="stat__num" data-count="50">50</span><span class="stat__suffix">+</span></p>
-        <p class="stat__label">PIPELINES SHIPPED</p>
+        <p class="stat__value"><span class="stat__num" data-count="5">5</span><span class="stat__suffix">+</span></p>
+        <p class="stat__label">ЛЕТ В ДАННЫХ</p>
       </div>
       <div class="stat reveal" data-delay="2">
-        <p class="stat__value"><span class="stat__num" data-count="30">30</span><span class="stat__suffix">+</span></p>
-        <p class="stat__label">SERVERS MANAGED</p>
+        <p class="stat__value"><span class="stat__num" data-count="2">2</span><span class="stat__suffix">+</span></p>
+        <p class="stat__label">ГОДА НА LEAD-РОЛЯХ</p>
       </div>
       <div class="stat reveal" data-delay="3">
         <p class="stat__value"><span class="stat__num" data-count="100">100</span><span class="stat__suffix">%</span></p>
-        <p class="stat__label">CURIOUS BY DEFAULT</p>
+        <p class="stat__label">УДАЛЁННО</p>
       </div>
     </section>
 
@@ -116,45 +115,50 @@
     <section id="about" class="section wrap" aria-labelledby="aboutTitle">
       <header class="sec-head reveal">
         <span class="sec-num">01</span>
-        <h2 id="aboutTitle">ABOUT.PLAYER</h2>
+        <h2 id="aboutTitle">ОБО МНЕ</h2>
         <span class="sec-rule" aria-hidden="true"></span>
       </header>
 
       <div class="about-grid">
         <div class="panel panel--player reveal">
-          <div class="panel__title">CHARACTER SHEET</div>
+          <div class="panel__title"><span>CHARACTER SHEET</span><span>LVL 44</span></div>
           <dl class="sheet">
-            <div><dt>NAME</dt><dd>Alex21</dd></div>
-            <div><dt>CLASS</dt><dd>Data Engineer / Linux Admin</dd></div>
-            <div><dt>GUILD</dt><dd>Data × Infrastructure</dd></div>
-            <div><dt>SKILL TREE</dt><dd>Pipelines · Linux · Automation</dd></div>
-            <div><dt>STATUS</dt><dd><span class="status-dot" aria-hidden="true"></span>OPEN TO COLLABS</dd></div>
+            <div><dt>NAME</dt><dd>Алексей Бонин</dd></div>
+            <div><dt>CLASS</dt><dd>Middle Data Engineer</dd></div>
+            <div><dt>GUILD</dt><dd>Тверь · удалённо</dd></div>
+            <div><dt>SKILL TREE</dt><dd>DWH · Airflow · ClickHouse · Linux</dd></div>
+            <div><dt>LANGUAGES</dt><dd>Русский · English B1</dd></div>
+            <div><dt>STATUS</dt><dd><span class="status-dot" aria-hidden="true"></span>ОТКРЫТ К ПРЕДЛОЖЕНИЯМ</dd></div>
           </dl>
         </div>
 
         <div class="about-copy reveal" data-delay="1">
           <p>
-            Hey, I’m <strong>Alex</strong> — a data engineer who enjoys problems that don’t fit
-            neatly in a spreadsheet (yet). I design the plumbing behind modern data teams:
-            ingestion, modeling, orchestration and observability that actually holds up in production.
+            Меня зовут <strong>Алексей Бонин</strong>, я инженер данных из Твери. В IT — 20+ лет:
+            начинал с защиты информации, Linux и телекома, затем прошёл через аналитику и BI,
+            а последние годы проектирую хранилища данных и ETL/ELT-потоки.
           </p>
           <p>
-            On the infrastructure side, I administer <strong>Linux systems</strong> — hardening
-            servers, automating deployments, and making sure the machines behind the data stack
-            stay fast, observable and boring (in the best possible way).
+            Сейчас работаю в <strong>«ГлобалДрайв»</strong>: проектирую DWH на кластере ClickHouse,
+            строю инкрементальные загрузки в Airflow из 1С, Bitrix, Odoo, Яндекс Метрики и Директа,
+            Google Analytics, слежу за качеством данных и документацией, парсинг без API — Python + Selenium.
+            До этого в <strong>«Технологиях Доверия»</strong> руководил направлением data engineering,
+            мигрировал SAP ERP в ClickHouse, строил EDW на Data Vault 2.0 и подсистему Data Quality.
           </p>
           <p>
-            Whether I’m debugging a pipeline at 2 a.m. or rescuing a production server, I care about
-            the same thing: <strong>turning messy inputs into confident decisions.</strong>
-            I also mentor people breaking into data engineering and Linux administration.
+            Люблю объяснять сложное просто и делиться опытом: был наставником инженеров данных,
+            проводил собеседования на дата-инженеров и DevOps, создал профиль на getmentor.dev.
+            Вне работы — Python, Linux, умный дом на Home Assistant, ESP/Arduino и Kaggle.
           </p>
 
           <div class="now-playing">
             <span class="now-playing__label">NOW PLAYING</span>
             <div class="now-playing__track">
-              <span>BUILDING DATA PLATFORMS</span>
+              <span>ПРОЕКТИРУЮ DWH</span>
               <span aria-hidden="true">·</span>
-              <span>KEEPING LINUX BORING</span>
+              <span>СТРОЮ ETL/ELT</span>
+              <span aria-hidden="true">·</span>
+              <span>ДЕЛЮСЬ ОПЫТОМ</span>
             </div>
           </div>
         </div>
@@ -165,7 +169,7 @@
     <section id="what" class="section wrap" aria-labelledby="whatTitle">
       <header class="sec-head reveal">
         <span class="sec-num">02</span>
-        <h2 id="whatTitle">CHOOSE YOUR CLASS</h2>
+        <h2 id="whatTitle">ЧЕМ Я ЗАНИМАЮСЬ</h2>
         <span class="sec-rule" aria-hidden="true"></span>
       </header>
 
@@ -174,65 +178,65 @@
           <div class="card__head">
             <div class="card__icon" aria-hidden="true">DB</div>
             <div>
-              <h3>DATA ENGINEER</h3>
-              <p class="card__tag">CLASS: BUILDER</p>
+              <h3>DATA ENGINEER / DWH</h3>
+              <p class="card__tag">КЛАСС: DATA ENGINEER</p>
             </div>
           </div>
           <div class="card__body">
-            <p>Reliable data platforms, from raw event to trusted metric.</p>
+            <p>Проектирую хранилища и потоки данных, которым можно доверять.</p>
             <ul>
-              <li>Batch &amp; streaming pipelines with Airflow, Spark and Kafka</li>
-              <li>Analytics engineering with dbt and modern warehouses</li>
-              <li>Data quality, lineage, observability and cloud cost tuning</li>
+              <li>DWH на ClickHouse, PostgreSQL и MS SQL: слои, модели, документация</li>
+              <li>ETL/ELT в Apache Airflow и NiFi: Python, SQL, инкрементальные загрузки</li>
+              <li>Data Vault 2.0, dbt-модели и тесты, миграции SAP ERP → DWH</li>
             </ul>
           </div>
           <div class="card__foot">
             <span>OUTPUT: TRUSTED DATA</span>
-            <span aria-label="Difficulty 4 out of 5">DIFFICULTY ▮▮▮▮▯</span>
+            <span aria-label="Сложность 4 из 5">DIFFICULTY ▮▮▮▮▯</span>
           </div>
         </article>
 
         <article class="card card--yellow reveal" data-delay="1">
           <div class="card__head">
-            <div class="card__icon" aria-hidden="true">LX</div>
+            <div class="card__icon" aria-hidden="true">DQ</div>
             <div>
-              <h3>LINUX ADMINISTRATOR</h3>
-              <p class="card__tag">CLASS: SYSADMIN</p>
+              <h3>DATA QUALITY &amp; BI</h3>
+              <p class="card__tag">КЛАСС: DATA QUALITY</p>
             </div>
           </div>
           <div class="card__body">
-            <p>Fast, secure and boring Linux systems — exactly as production should be.</p>
+            <p>Слежу, чтобы цифры совпадали с реальностью, а отчёты отвечали на вопросы бизнеса.</p>
             <ul>
-              <li>Debian / RHEL setup, hardening and patch management</li>
-              <li>systemd services, networking, firewalls and backups</li>
-              <li>Monitoring, troubleshooting and automation with Bash &amp; Ansible</li>
+              <li>Контроль качества: dbt tests, Great Expectations, сверки с источниками</li>
+              <li>BI и дашборды: Metabase, Apache Superset, Power BI + DAX, Grafana</li>
+              <li>Отчётность для финансов, производства и клиентов; Jira- и KPI-отчёты</li>
             </ul>
           </div>
           <div class="card__foot">
-            <span>OUTPUT: UPTIME &amp; SANITY</span>
-            <span aria-label="Difficulty 4 out of 5">DIFFICULTY ▮▮▮▮▯</span>
+            <span>OUTPUT: TRUSTED NUMBERS</span>
+            <span aria-label="Сложность 4 из 5">DIFFICULTY ▮▮▮▮▯</span>
           </div>
         </article>
 
         <article class="card card--pink reveal" data-delay="2">
           <div class="card__head">
-            <div class="card__icon" aria-hidden="true">MT</div>
+            <div class="card__icon" aria-hidden="true">LX</div>
             <div>
-              <h3>MENTOR / BUILDER</h3>
-              <p class="card__tag">CLASS: ALLY</p>
+              <h3>LINUX &amp; INFRASTRUCTURE</h3>
+              <p class="card__tag">КЛАСС: LINUX / DEVOPS</p>
             </div>
           </div>
           <div class="card__body">
-            <p>1:1 guidance for people leveling up in data engineering and Linux administration.</p>
+            <p>Фундамент, на котором всё работает: серверы, контейнеры и мониторинг.</p>
             <ul>
-              <li>Data engineering roadmaps, portfolio projects and code reviews</li>
-              <li>Linux labs: permissions, networking, systemd and hardening</li>
-              <li>Mock interviews and real-world troubleshooting practice</li>
+              <li>Linux (Astra Linux SE и др.), Bash, права доступа, безопасность</li>
+              <li>Docker, Git, S3 / MinIO, резервное копирование и восстановление</li>
+              <li>Мониторинг и логи: Prometheus, Loki, Promtail, Grafana, Zabbix</li>
             </ul>
           </div>
           <div class="card__foot">
-            <span>OUTPUT: CONFIDENT OPERATORS</span>
-            <span aria-label="Difficulty 3 out of 5">DIFFICULTY ▮▮▮▯▯</span>
+            <span>OUTPUT: UPTIME 24/7</span>
+            <span aria-label="Сложность 4 из 5">DIFFICULTY ▮▮▮▮▯</span>
           </div>
         </article>
       </div>
@@ -242,112 +246,151 @@
     <section id="skills" class="section wrap" aria-labelledby="skillsTitle">
       <header class="sec-head reveal">
         <span class="sec-num">03</span>
-        <h2 id="skillsTitle">SKILL TREE</h2>
+        <h2 id="skillsTitle">НАВЫКИ</h2>
         <span class="sec-rule" aria-hidden="true"></span>
       </header>
 
+      <p class="sec-note reveal">Уровни — как в резюме: продвинутый, средний и базовый. Прогресс-бары показывают, где я чувствую себя уверенно, а что только изучаю и тестирую.</p>
+
       <div class="skills-grid">
         <div class="panel skill-panel skill-panel--cyan reveal">
-          <div class="panel__title"><span>DATA ENGINEERING</span><span>XP 92%</span></div>
+          <div class="panel__title"><span>ПРОДВИНУТЫЙ</span><span>XP 94%</span></div>
           <div class="skill-list">
             <div class="skill">
-              <div class="skill__top"><span class="skill__name">PYTHON</span><span class="skill__val">95</span></div>
-              <div class="bar" role="progressbar" aria-label="Python" aria-valuemin="0" aria-valuemax="100" aria-valuenow="95"><span class="bar__fill" style="--level:95%"></span></div>
+              <div class="skill__top"><span class="skill__name">LINUX</span><span class="skill__val">95</span></div>
+              <div class="bar" role="progressbar" aria-label="Linux" aria-valuemin="0" aria-valuemax="100" aria-valuenow="95"><span class="bar__fill" style="--level:95%"></span></div>
             </div>
             <div class="skill">
-              <div class="skill__top"><span class="skill__name">SQL &amp; DATA MODELING</span><span class="skill__val">95</span></div>
-              <div class="bar" role="progressbar" aria-label="SQL and data modeling" aria-valuemin="0" aria-valuemax="100" aria-valuenow="95"><span class="bar__fill" style="--level:95%"></span></div>
+              <div class="skill__top"><span class="skill__name">SQL</span><span class="skill__val">95</span></div>
+              <div class="bar" role="progressbar" aria-label="SQL" aria-valuemin="0" aria-valuemax="100" aria-valuenow="95"><span class="bar__fill" style="--level:95%"></span></div>
             </div>
             <div class="skill">
-              <div class="skill__top"><span class="skill__name">APACHE SPARK</span><span class="skill__val">88</span></div>
-              <div class="bar" role="progressbar" aria-label="Apache Spark" aria-valuemin="0" aria-valuemax="100" aria-valuenow="88"><span class="bar__fill" style="--level:88%"></span></div>
+              <div class="skill__top"><span class="skill__name">METABASE</span><span class="skill__val">90</span></div>
+              <div class="bar" role="progressbar" aria-label="Metabase" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"><span class="bar__fill" style="--level:90%"></span></div>
             </div>
             <div class="skill">
-              <div class="skill__top"><span class="skill__name">AIRFLOW / ORCHESTRATION</span><span class="skill__val">90</span></div>
-              <div class="bar" role="progressbar" aria-label="Airflow and orchestration" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"><span class="bar__fill" style="--level:90%"></span></div>
+              <div class="skill__top"><span class="skill__name">BASH</span><span class="skill__val">90</span></div>
+              <div class="bar" role="progressbar" aria-label="Bash" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"><span class="bar__fill" style="--level:90%"></span></div>
             </div>
             <div class="skill">
-              <div class="skill__top"><span class="skill__name">DBT / ANALYTICS ENGINEERING</span><span class="skill__val">90</span></div>
-              <div class="bar" role="progressbar" aria-label="dbt and analytics engineering" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"><span class="bar__fill" style="--level:90%"></span></div>
-            </div>
-            <div class="skill">
-              <div class="skill__top"><span class="skill__name">KAFKA / STREAMING</span><span class="skill__val">82</span></div>
-              <div class="bar" role="progressbar" aria-label="Kafka and streaming" aria-valuemin="0" aria-valuemax="100" aria-valuenow="82"><span class="bar__fill" style="--level:82%"></span></div>
-            </div>
-            <div class="skill">
-              <div class="skill__top"><span class="skill__name">CLOUD (AWS · GCP)</span><span class="skill__val">86</span></div>
-              <div class="bar" role="progressbar" aria-label="Cloud platforms AWS and GCP" aria-valuemin="0" aria-valuemax="100" aria-valuenow="86"><span class="bar__fill" style="--level:86%"></span></div>
-            </div>
-            <div class="skill">
-              <div class="skill__top"><span class="skill__name">DOCKER / KUBERNETES</span><span class="skill__val">80</span></div>
-              <div class="bar" role="progressbar" aria-label="Docker and Kubernetes" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80"><span class="bar__fill" style="--level:80%"></span></div>
+              <div class="skill__top"><span class="skill__name">DBEAVER</span><span class="skill__val">88</span></div>
+              <div class="bar" role="progressbar" aria-label="DBeaver" aria-valuemin="0" aria-valuemax="100" aria-valuenow="88"><span class="bar__fill" style="--level:88%"></span></div>
             </div>
           </div>
         </div>
 
         <div class="panel skill-panel skill-panel--yellow reveal" data-delay="1">
-          <div class="panel__title"><span>LINUX ADMINISTRATION</span><span>XP 88%</span></div>
+          <div class="panel__title"><span>СРЕДНИЙ // DATA</span><span>XP 80%</span></div>
           <div class="skill-list">
             <div class="skill">
-              <div class="skill__top"><span class="skill__name">LINUX (DEBIAN / RHEL)</span><span class="skill__val">92</span></div>
-              <div class="bar" role="progressbar" aria-label="Linux Debian and RHEL" aria-valuemin="0" aria-valuemax="100" aria-valuenow="92"><span class="bar__fill" style="--level:92%"></span></div>
+              <div class="skill__top"><span class="skill__name">PYTHON</span><span class="skill__val">85</span></div>
+              <div class="bar" role="progressbar" aria-label="Python" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85"><span class="bar__fill" style="--level:85%"></span></div>
             </div>
             <div class="skill">
-              <div class="skill__top"><span class="skill__name">BASH SCRIPTING</span><span class="skill__val">90</span></div>
-              <div class="bar" role="progressbar" aria-label="Bash scripting" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"><span class="bar__fill" style="--level:90%"></span></div>
+              <div class="skill__top"><span class="skill__name">APACHE AIRFLOW</span><span class="skill__val">84</span></div>
+              <div class="bar" role="progressbar" aria-label="Apache Airflow" aria-valuemin="0" aria-valuemax="100" aria-valuenow="84"><span class="bar__fill" style="--level:84%"></span></div>
             </div>
             <div class="skill">
-              <div class="skill__top"><span class="skill__name">SYSTEMD &amp; SERVICES</span><span class="skill__val">88</span></div>
-              <div class="bar" role="progressbar" aria-label="systemd and services" aria-valuemin="0" aria-valuemax="100" aria-valuenow="88"><span class="bar__fill" style="--level:88%"></span></div>
+              <div class="skill__top"><span class="skill__name">CLICKHOUSE</span><span class="skill__val">84</span></div>
+              <div class="bar" role="progressbar" aria-label="ClickHouse" aria-valuemin="0" aria-valuemax="100" aria-valuenow="84"><span class="bar__fill" style="--level:84%"></span></div>
             </div>
             <div class="skill">
-              <div class="skill__top"><span class="skill__name">NETWORKING &amp; FIREWALLS</span><span class="skill__val">86</span></div>
-              <div class="bar" role="progressbar" aria-label="Networking and firewalls" aria-valuemin="0" aria-valuemax="100" aria-valuenow="86"><span class="bar__fill" style="--level:86%"></span></div>
+              <div class="skill__top"><span class="skill__name">DWH</span><span class="skill__val">84</span></div>
+              <div class="bar" role="progressbar" aria-label="Проектирование DWH" aria-valuemin="0" aria-valuemax="100" aria-valuenow="84"><span class="bar__fill" style="--level:84%"></span></div>
             </div>
             <div class="skill">
-              <div class="skill__top"><span class="skill__name">SECURITY HARDENING</span><span class="skill__val">88</span></div>
-              <div class="bar" role="progressbar" aria-label="Security hardening" aria-valuemin="0" aria-valuemax="100" aria-valuenow="88"><span class="bar__fill" style="--level:88%"></span></div>
+              <div class="skill__top"><span class="skill__name">POSTGRESQL</span><span class="skill__val">82</span></div>
+              <div class="bar" role="progressbar" aria-label="PostgreSQL" aria-valuemin="0" aria-valuemax="100" aria-valuenow="82"><span class="bar__fill" style="--level:82%"></span></div>
             </div>
             <div class="skill">
-              <div class="skill__top"><span class="skill__name">ANSIBLE / CONFIG MGMT</span><span class="skill__val">85</span></div>
-              <div class="bar" role="progressbar" aria-label="Ansible and configuration management" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85"><span class="bar__fill" style="--level:85%"></span></div>
+              <div class="skill__top"><span class="skill__name">DBT</span><span class="skill__val">80</span></div>
+              <div class="bar" role="progressbar" aria-label="dbt" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80"><span class="bar__fill" style="--level:80%"></span></div>
             </div>
             <div class="skill">
-              <div class="skill__top"><span class="skill__name">MONITORING &amp; LOGGING</span><span class="skill__val">84</span></div>
-              <div class="bar" role="progressbar" aria-label="Monitoring and logging" aria-valuemin="0" aria-valuemax="100" aria-valuenow="84"><span class="bar__fill" style="--level:84%"></span></div>
+              <div class="skill__top"><span class="skill__name">FASTAPI</span><span class="skill__val">76</span></div>
+              <div class="bar" role="progressbar" aria-label="FastAPI" aria-valuemin="0" aria-valuemax="100" aria-valuenow="76"><span class="bar__fill" style="--level:76%"></span></div>
             </div>
             <div class="skill">
-              <div class="skill__top"><span class="skill__name">BACKUPS &amp; STORAGE (LVM)</span><span class="skill__val">83</span></div>
-              <div class="bar" role="progressbar" aria-label="Backups and storage with LVM" aria-valuemin="0" aria-valuemax="100" aria-valuenow="83"><span class="bar__fill" style="--level:83%"></span></div>
+              <div class="skill__top"><span class="skill__name">S3 / MINIO</span><span class="skill__val">76</span></div>
+              <div class="bar" role="progressbar" aria-label="S3 и MinIO" aria-valuemin="0" aria-valuemax="100" aria-valuenow="76"><span class="bar__fill" style="--level:76%"></span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel skill-panel skill-panel--pink reveal" data-delay="2">
+          <div class="panel__title"><span>СРЕДНИЙ // TOOLS</span><span>XP 78%</span></div>
+          <div class="skill-list">
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">DOCKER</span><span class="skill__val">80</span></div>
+              <div class="bar" role="progressbar" aria-label="Docker" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80"><span class="bar__fill" style="--level:80%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">GIT</span><span class="skill__val">80</span></div>
+              <div class="bar" role="progressbar" aria-label="Git" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80"><span class="bar__fill" style="--level:80%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">APACHE SUPERSET</span><span class="skill__val">80</span></div>
+              <div class="bar" role="progressbar" aria-label="Apache Superset" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80"><span class="bar__fill" style="--level:80%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">RABBITMQ</span><span class="skill__val">74</span></div>
+              <div class="bar" role="progressbar" aria-label="RabbitMQ" aria-valuemin="0" aria-valuemax="100" aria-valuenow="74"><span class="bar__fill" style="--level:74%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">R</span><span class="skill__val">74</span></div>
+              <div class="bar" role="progressbar" aria-label="Язык R" aria-valuemin="0" aria-valuemax="100" aria-valuenow="74"><span class="bar__fill" style="--level:74%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">ZEPPELIN</span><span class="skill__val">72</span></div>
+              <div class="bar" role="progressbar" aria-label="Apache Zeppelin" aria-valuemin="0" aria-valuemax="100" aria-valuenow="72"><span class="bar__fill" style="--level:72%"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__top"><span class="skill__name">АНГЛИЙСКИЙ (B1)</span><span class="skill__val">65</span></div>
+              <div class="bar" role="progressbar" aria-label="Английский язык, уровень B1" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65"><span class="bar__fill" style="--level:65%"></span></div>
             </div>
           </div>
         </div>
       </div>
 
       <div class="panel toolkit reveal">
-        <div class="panel__title"><span>INVENTORY // TOOLKIT</span><span>+99 ITEMS</span></div>
-        <ul class="chips" aria-label="Tools and methods">
-          <li class="chip">PYTHON</li>
-          <li class="chip">SQL</li>
-          <li class="chip">R</li>
-          <li class="chip">SPARK</li>
-          <li class="chip">AIRFLOW</li>
-          <li class="chip">DBT</li>
+        <div class="panel__title"><span>БАЗОВЫЙ УРОВЕНЬ // ИЗУЧАЮ И ТЕСТИРУЮ</span><span>+10</span></div>
+        <ul class="chips" aria-label="Навыки базового уровня">
+          <li class="chip">GREENPLUM</li>
           <li class="chip">KAFKA</li>
-          <li class="chip">CLICKHOUSE</li>
+          <li class="chip">HDFS</li>
+          <li class="chip">PYSPARK</li>
+          <li class="chip">ELASTICSEARCH</li>
+          <li class="chip">OPENMETADATA</li>
+          <li class="chip">NEO4J</li>
+          <li class="chip">GREMLIN</li>
           <li class="chip">TRINO</li>
-          <li class="chip">POSTGRES</li>
-          <li class="chip">SUPERSET</li>
-          <li class="chip">METABASE</li>
-          <li class="chip">DOCKER</li>
-          <li class="chip">GIT</li>
-          <li class="chip">LINUX</li>
-          <li class="chip">BASH</li>
-          <li class="chip">NGINX</li>
-          <li class="chip">ANSIBLE</li>
-          <li class="chip">PROMETHEUS</li>
+          <li class="chip">ICEBERG</li>
+        </ul>
+      </div>
+
+      <div class="panel toolkit reveal">
+        <div class="panel__title"><span>ИНСТРУМЕНТЫ ИЗ ПРАКТИКИ // ОПЫТ ПРОЕКТОВ</span><span>+20</span></div>
+        <ul class="chips" aria-label="Инструменты из проектов">
+          <li class="chip">APACHE NIFI</li>
+          <li class="chip">MS SQL</li>
+          <li class="chip">PANDAS</li>
+          <li class="chip">SQLALCHEMY</li>
+          <li class="chip">POWER BI + DAX</li>
           <li class="chip">GRAFANA</li>
-          <li class="chip">SSH</li>
+          <li class="chip">PROMETHEUS</li>
+          <li class="chip">LOKI</li>
+          <li class="chip">PROMTAIL</li>
+          <li class="chip">GREAT EXPECTATIONS</li>
+          <li class="chip">N8N</li>
+          <li class="chip">SELENIUM</li>
+          <li class="chip">MINIO</li>
+          <li class="chip">JENKINS</li>
+          <li class="chip">ORACLE</li>
+          <li class="chip">MYSQL</li>
+          <li class="chip">DATA VAULT 2.0</li>
+          <li class="chip">1С:ERP</li>
+          <li class="chip">JIRA</li>
+          <li class="chip">CONFLUENCE</li>
         </ul>
       </div>
     </section>
@@ -356,57 +399,62 @@
     <section id="mentoring" class="section wrap" aria-labelledby="mentoringTitle">
       <header class="sec-head reveal">
         <span class="sec-num">04</span>
-        <h2 id="mentoringTitle">MENTORSHIP</h2>
+        <h2 id="mentoringTitle">МЕНТОРСТВО</h2>
         <span class="sec-rule" aria-hidden="true"></span>
       </header>
 
       <div class="mentor-panel reveal">
         <div class="mentor-intro">
-          <p class="mentor-kicker">GUILD HALL // GIVE BACK</p>
-          <h3>LEVEL UP TOGETHER</h3>
+          <p class="mentor-kicker">GUILD HALL // ДЕЛЮСЬ ОПЫТОМ</p>
+          <h3>ПОМОГАЮ РАСТИ</h3>
           <p class="mentor-copy">
-            I mentor people breaking into <strong>data engineering</strong> and
-            <strong>Linux administration</strong> — no gatekeeping, no vague advice. Just practical
-            next steps, real labs and honest feedback on your work.
+            Мне нравится делиться опытом и объяснять сложное просто. В «Технологиях Доверия» я был
+            наставником инженеров данных и проводил собеседования на дата-инженеров и DevOps,
+            а сейчас развиваю профиль на <strong>getmentor.dev</strong>.
           </p>
-          <div class="mentor-meta" aria-label="Mentoring formats">
-            <span>1:1 SESSIONS</span>
-            <span>CODE REVIEWS</span>
-            <span>ROADMAPS</span>
-            <span>HANDS-ON LABS</span>
+          <div class="mentor-meta" aria-label="Форматы менторства">
+            <span>1:1 СЕССИИ</span>
+            <span>РАЗБОР ПРОЕКТОВ</span>
+            <span>ПЛАН РАЗВИТИЯ</span>
+            <span>ПОДГОТОВКА К ИНТЕРВЬЮ</span>
           </div>
-          <a class="btn btn--primary" href="#contact">REQUEST MENTORING <span aria-hidden="true">▸</span></a>
+          <div class="mentor-actions">
+            <a class="btn btn--primary" href="#contact">ЗАПРОСИТЬ МЕНТОРСТВО <span aria-hidden="true">▸</span></a>
+            <a class="mentor-link" href="https://getmentor.dev/mentor/bonin-aleksey-2997" target="_blank" rel="noopener noreferrer">GETMENTOR.DEV ↗</a>
+          </div>
         </div>
 
         <div class="mentor-tracks">
           <article class="mentor-track mentor-track--cyan">
-            <h4>DATA ENGINEERING MENTORING</h4>
+            <h4>DATA ENGINEERING</h4>
             <ul>
-              <li>Roadmaps from first query to production pipelines</li>
-              <li>Portfolio projects, dbt models and pipeline reviews</li>
-              <li>Interview prep for data / analytics engineering roles</li>
+              <li>С чего начать: SQL, Python, Linux и базы данных</li>
+              <li>Разбор проектов: DWH, Airflow, dbt, ClickHouse, Python</li>
+              <li>Подготовка к собеседованию на дата-инженера</li>
             </ul>
           </article>
 
           <article class="mentor-track mentor-track--green">
-            <h4>LINUX ADMINISTRATION MENTORING</h4>
+            <h4>LINUX &amp; DEVOPS</h4>
             <ul>
-              <li>Permissions, processes, systemd and networking fundamentals</li>
-              <li>Server hardening, SSH, firewalls and backup drills</li>
-              <li>Real-world troubleshooting labs and certification prep</li>
+              <li>Основы Linux: права, процессы, systemd, сеть</li>
+              <li>Администрирование серверов: SSH, безопасность, бэкапы</li>
+              <li>Docker, Git, мониторинг и базовые практики эксплуатации</li>
             </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ============ QUEST LOG ============ -->
+    <!-- ============ EXPERIENCE ============ -->
     <section id="quests" class="section wrap" aria-labelledby="questsTitle">
       <header class="sec-head reveal">
         <span class="sec-num">05</span>
-        <h2 id="questsTitle">QUEST LOG</h2>
+        <h2 id="questsTitle">ОПЫТ РАБОТЫ</h2>
         <span class="sec-rule" aria-hidden="true"></span>
       </header>
+
+      <p class="sec-note reveal">20 лет 5 месяцев в IT. Ниже — ключевые роли и проекты последних лет, а ранние годы собраны в одном ретро-блоке.</p>
 
       <ol class="quests">
         <li class="quest quest--green reveal" data-delay="0">
@@ -414,10 +462,16 @@
           <div class="quest__card">
             <div class="quest__meta">
               <span class="quest__badge">NOW</span>
-              <span class="quest__when">MAIN QUEST · ACTIVE</span>
+              <span class="quest__when">МАЙ 2025 — СЕЙЧАС · ГЛОБАЛДРАЙВ · МОСКВА</span>
             </div>
-            <h3>DATA ENGINEER // BUILDING THE PIPES</h3>
-            <p>Designing and shipping end-to-end data platforms: ingestion, transformation, orchestration and observability. If a dashboard is trusted at 9 a.m. on Monday, my job is done.</p>
+            <h3>MIDDLE DATA ENGINEER // DWH НА CLICKHOUSE</h3>
+            <p>Проектирую хранилище данных на кластере ClickHouse и отвечаю за его слои и наполнение.</p>
+            <ul class="quest__list">
+              <li>ETL/ELT-потоки в Airflow (Python): 1С, Bitrix, Odoo, Яндекс Метрика и Директ, Google Analytics, Metricool</li>
+              <li>Инкрементальные загрузки, контроль качества данных и оповещения об инцидентах</li>
+              <li>Документация DWH в Confluence; тестовая среда ClickHouse + Airflow на Docker и Linux</li>
+              <li>Парсинг данных из источников без API (Python + Selenium) и разбор PDF (Python); мониторинг стека в Grafana</li>
+            </ul>
           </div>
         </li>
 
@@ -425,88 +479,176 @@
           <div class="quest__node" aria-hidden="true">02</div>
           <div class="quest__card">
             <div class="quest__meta">
-              <span class="quest__badge">SIDE QUEST</span>
-              <span class="quest__when">LINUX ADMINISTRATION · ONGOING</span>
+              <span class="quest__badge">LEAD</span>
+              <span class="quest__when">СЕН 2024 — МАЙ 2025 · ТЕХНОЛОГИИ ДОВЕРИЯ · МОСКВА</span>
             </div>
-            <h3>LINUX ADMIN // KEEPING THE LIGHTS ON</h3>
-            <p>Administering and hardening Linux servers: users and permissions, systemd, networking, firewalls, patching, backups and monitoring. Automating the boring parts so the interesting parts get attention.</p>
+            <h3>ВЕДУЩИЙ ИНЖЕНЕР ДАННЫХ // ЛИД НАПРАВЛЕНИЯ</h3>
+            <p>Лидировал направление data engineering: оценивал проекты, вёл команду, был наставником, проектировал DWH и ETL-концепции, проводил собеседования дата-инженеров и DevOps.</p>
+            <ul class="quest__list">
+              <li>Миграция SAP ERP → DWH: ClickHouse + Apache NiFi</li>
+              <li>EDW для ритейла: Data Vault 2.0, PostgreSQL + Apache Airflow</li>
+              <li>DWH финансовой отчётности: MS SQL + dbt + Git</li>
+              <li>Data Quality-подсистема: PostgreSQL + Great Expectations + FastAPI + n8n</li>
+            </ul>
           </div>
         </li>
 
-        <li class="quest quest--purple reveal" data-delay="2">
+        <li class="quest quest--cyan reveal" data-delay="2">
           <div class="quest__node" aria-hidden="true">03</div>
           <div class="quest__card">
             <div class="quest__meta">
-              <span class="quest__badge">GUILD</span>
-              <span class="quest__when">MENTORSHIP · ONGOING</span>
+              <span class="quest__badge">SENIOR</span>
+              <span class="quest__when">АВГ 2023 — СЕН 2024 · ТЕХНОЛОГИИ ДОВЕРИЯ · МОСКВА</span>
             </div>
-            <h3>GIVE BACK // DATA &amp; LINUX MENTORING</h3>
-            <p>Running 1:1 sessions, code reviews and hands-on Linux labs for people breaking into data engineering or leveling up their sysadmin skills. Teaching is the best debugging tool.</p>
-          </div>
-        </li>
-
-        <li class="quest quest--cyan reveal" data-delay="3">
-          <div class="quest__node" aria-hidden="true">04</div>
-          <div class="quest__card">
-            <div class="quest__meta">
-              <span class="quest__badge">PREV</span>
-              <span class="quest__when">ANALYTICS ENGINEER</span>
-            </div>
-            <h3>FROM SPREADSHEETS TO SYSTEMS</h3>
-            <p>Replaced fragile manual reporting with modeled warehouses, tested transformations and self-serve dashboards. Learned that the hardest part of data is rarely the tooling — it’s the trust.</p>
+            <h3>СТАРШИЙ ИНЖЕНЕР ДАННЫХ // ОТ SAP ДО BI</h3>
+            <p>Проектировал DWH на PostgreSQL и ClickHouse, строил ETL в NiFi и Airflow, модели dbt и BI-отчётность, разворачивал мониторинг.</p>
+            <ul class="quest__list">
+              <li>Миграция данных SAP в DWH на bare metal и в облаке; финансовая отчётность в Metabase</li>
+              <li>API на FastAPI для настройки Metabase; Python-скрипт анализа пользователей и привилегий</li>
+              <li>Мониторинг ETL и БД: Prometheus, Promtail, Loki, Grafana; объектное хранилище S3 / MinIO</li>
+              <li>Концепция выгрузки SAP → ClickHouse на Airflow, S3 и clickhouse-local</li>
+            </ul>
           </div>
         </li>
 
         <li class="quest quest--pink reveal" data-delay="3">
+          <div class="quest__node" aria-hidden="true">04</div>
+          <div class="quest__card">
+            <div class="quest__meta">
+              <span class="quest__badge">DATA</span>
+              <span class="quest__when">МАЙ 2023 — СЕН 2023 · ЛОГЛАБ · МОСКВА</span>
+            </div>
+            <h3>ДАТА-ИНЖЕНЕР // ПЕРВЫЙ ПРОДАКШН DWH</h3>
+            <p>Организовал хранилище данных, настроил ELT-пайплайны и отчётность для внутренних и внешних клиентов компании.</p>
+            <p class="quest__stack">СТЕК: MYSQL · ORACLE · POSTGRESQL · APACHE AIRFLOW · SSRS · METABASE</p>
+          </div>
+        </li>
+
+        <li class="quest quest--purple reveal" data-delay="3">
           <div class="quest__node" aria-hidden="true">05</div>
           <div class="quest__card">
             <div class="quest__meta">
-              <span class="quest__badge">ORIGIN</span>
-              <span class="quest__when">PLAYER 1 ENTERS THE GAME</span>
+              <span class="quest__badge">LEAD</span>
+              <span class="quest__when">СЕН 2021 — МАЙ 2023 · КЛЮЧЕВЫЕ СИСТЕМЫ И КОМПОНЕНТЫ · ТВЕРЬ</span>
             </div>
-            <h3>FIRST LINE OF CODE</h3>
-            <p>Started with curiosity, a terminal and far too much coffee. Broke things, fixed them, asked “why does this number not match?” one too many times — and never stopped.</p>
+            <h3>РУКОВОДИТЕЛЬ СИТУАЦИОННО-АНАЛИТИЧЕСКОГО ЦЕНТРА</h3>
+            <p>Строил аналитику и отчётность для металлургического производства: PostgreSQL, ClickHouse, Power BI + DAX, Superset, Grafana, ETL из 1С ERP на Jenkins + pandas + SQLAlchemy.</p>
+            <ul class="quest__list">
+              <li>Импортозамещение: перевёл отчётность с PostgreSQL + Power BI на ClickHouse + Apache Superset (deb-пакеты + Docker)</li>
+              <li>Отчёты по Jira (REST API + pandas + PostgreSQL + Power BI + smtplib) и по качеству продукции</li>
+              <li>Веб-интерфейс разузлования продукции: SQLAlchemy + рекурсивный SQL + pandas + Bottle</li>
+              <li>Telegram-бот с KPI-графиками (python-telegram-bot + pandas + plotly); утилита поиска по номенклатуре</li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="quest quest--orange reveal" data-delay="3">
+          <div class="quest__node" aria-hidden="true">06</div>
+          <div class="quest__card">
+            <div class="quest__meta">
+              <span class="quest__badge">RETRO</span>
+              <span class="quest__when">ИЮН 2006 — СЕН 2021 · РАННИЕ ГОДЫ</span>
+            </div>
+            <h3>20 ЛЕТ В IT: ТЕЛЕКОМ, ИБ, LINUX И ПРОИЗВОДСТВО</h3>
+            <p>До данных — 15 лет в телекоме, информационной безопасности, Linux-администрировании и на производстве.</p>
+            <ul class="quest__list quest__list--compact">
+              <li>2020–2021 · КСК, руководитель проекта: внедрение 1С ERP на производстве</li>
+              <li>2017–2020 · Ahlstrom-Munksjö, ИТ-специалист: сети, VMware, Cisco, Zabbix, автоматизация</li>
+              <li>2013–2017 · НПО «РусБИТех», начальник сектора сопровождения НИОКР + специалист по защите информации: Linux, Astra Linux SE, PHP + PostgreSQL</li>
+              <li>2009–2013 · Tele2-Тверь, инженер по эксплуатации коммутаторов: NSN DX200 (HLR, MGW, MSS, BSC)</li>
+              <li>2006–2009 · ФГУП «НИИИТ», ведущий инженер по защите информации: Linux, SQL, PHP, C++ / VB</li>
+            </ul>
           </div>
         </li>
       </ol>
     </section>
 
+    <!-- ============ EDUCATION ============ -->
+    <section id="education" class="section wrap" aria-labelledby="educationTitle">
+      <header class="sec-head reveal">
+        <span class="sec-num">06</span>
+        <h2 id="educationTitle">ОБРАЗОВАНИЕ</h2>
+        <span class="sec-rule" aria-hidden="true"></span>
+      </header>
+
+      <div class="edu-grid">
+        <div class="edu-col">
+          <div class="panel edu-panel reveal">
+            <div class="panel__title"><span>ОБРАЗОВАНИЕ</span><span>2006</span></div>
+            <div class="edu-body">
+              <h3>Тверской государственный технический университет</h3>
+              <p class="edu-degree">Информатик-экономист · диплом специалиста</p>
+              <p class="edu-meta">Тверь · 2006</p>
+            </div>
+          </div>
+
+          <div class="panel edu-panel reveal" data-delay="1">
+            <div class="panel__title"><span>ВНЕ РАБОТЫ</span><span>+∞</span></div>
+            <div class="edu-body">
+              <p>Python, Linux, умный дом на Home Assistant, программирование ESP и Arduino. В свободное время — Kaggle и машинное обучение.</p>
+              <a class="edu-link" href="https://www.kaggle.com/alex2182" target="_blank" rel="noopener noreferrer">KAGGLE.COM/ALEX2182 ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel edu-panel edu-panel--courses reveal" data-delay="1">
+          <div class="panel__title"><span>КУРСЫ И ПОВЫШЕНИЕ КВАЛИФИКАЦИИ</span><span>10</span></div>
+          <ul class="course-list">
+            <li><span class="course__year">2024</span><span class="course__text"><strong>Docker</strong> — karpov.courses</span></li>
+            <li><span class="course__year">2024</span><span class="course__text"><strong>Поколение Python: курс для продвинутых</strong> — Stepik, с отличием</span></li>
+            <li><span class="course__year">2023</span><span class="course__text"><strong>Основы статистики. Часть 2</strong> — Bioinformatics Institute (Stepik), с отличием</span></li>
+            <li><span class="course__year">2023</span><span class="course__text"><strong>GPDE: GreenPlum для инженеров данных и аналитиков данных</strong> — Школа больших данных</span></li>
+            <li><span class="course__year">2022</span><span class="course__text"><strong>Интерактивный тренажёр по SQL</strong> — ДВФУ (Stepik), с отличием</span></li>
+            <li><span class="course__year">2022</span><span class="course__text"><strong>Основы статистики</strong> — Bioinformatics Institute (Stepik), с отличием</span></li>
+            <li><span class="course__year">2022</span><span class="course__text"><strong>Основы программирования на R</strong> — Bioinformatics Institute (Stepik), с отличием</span></li>
+            <li><span class="course__year">2020</span><span class="course__text"><strong>КЛИК: развитие антикризисных лидеров и команд цифровой экономики</strong> — Университет Иннополис</span></li>
+            <li><span class="course__year">2009</span><span class="course__text"><strong>BSC Troubleshooting</strong> — Nokia Siemens Networks</span></li>
+            <li><span class="course__year">2007</span><span class="course__text"><strong>Аттестация объектов информатизации по требованиям безопасности информации</strong> — УЦ ЦБИ</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ CONTACT ============ -->
     <section id="contact" class="section wrap" aria-labelledby="contactTitle">
       <header class="sec-head reveal">
-        <span class="sec-num">06</span>
-        <h2 id="contactTitle">CONTACT.SYS</h2>
+        <span class="sec-num">07</span>
+        <h2 id="contactTitle">КОНТАКТЫ</h2>
         <span class="sec-rule" aria-hidden="true"></span>
       </header>
 
       <div class="contact-panel reveal">
-        <p class="eyebrow eyebrow--center"><span class="dot" aria-hidden="true"></span>READY PLAYER TWO?</p>
-        <h2>LET’S BUILD SOMETHING LEGENDARY</h2>
+        <p class="eyebrow eyebrow--center"><span class="dot" aria-hidden="true"></span>READY PLAYER TWO? // ОТКРЫТ К ПРЕДЛОЖЕНИЯМ</p>
+        <h2>ДАВАЙТЕ ПОСТРОИМ ЧТО-ТО НАДЁЖНОЕ</h2>
         <p class="contact__lead">
-          Got a gnarly data problem, a server that needs taming, or a mentoring roadmap to map
-          out? My inbox is open.
+          Ищу позицию Data Engineer: полная или частичная занятость, удалённо. Открыт к проектам
+          по DWH, ETL/ELT, Data Quality, BI и Linux-инфраструктуре, а также к менторским сессиям.
         </p>
 
         <div class="contact__actions">
-          <a class="btn btn--primary" href="mailto:alex21.82@mail.ru">EMAIL ME <span aria-hidden="true">▸</span></a>
-          <button class="btn btn--ghost" id="copyEmail" type="button" data-email="alex21.82@mail.ru">COPY EMAIL</button>
+          <a class="btn btn--primary" href="mailto:alex21.82@mail.ru">НАПИСАТЬ EMAIL <span aria-hidden="true">▸</span></a>
+          <button class="btn btn--ghost" id="copyEmail" type="button" data-email="alex21.82@mail.ru">СКОПИРОВАТЬ EMAIL</button>
         </div>
 
-        <ul class="socials" aria-label="Social links">
-          <li><a href="https://github.com/Alex2182" target="_blank" rel="noopener noreferrer">GITHUB</a></li>
-          <li><a href="https://www.linkedin.com/in/aleksey-bonin-235746272/" target="_blank" rel="noopener noreferrer">LINKEDIN</a></li>
-          <li><a href="https://t.me/AlexeyBonin" target="_blank" rel="noopener noreferrer">Telegram</a></li>
+        <ul class="socials" aria-label="Контакты и профили">
+          <li><a href="https://t.me/AlexeyBonin" target="_blank" rel="noopener noreferrer">TELEGRAM @ALEXEYBONIN</a></li>
+          <li><a href="https://github.com/alex2182" target="_blank" rel="noopener noreferrer">GITHUB</a></li>
+          <li><a href="https://www.kaggle.com/alex2182" target="_blank" rel="noopener noreferrer">KAGGLE</a></li>
+          <li><a href="https://getmentor.dev/mentor/bonin-aleksey-2997" target="_blank" rel="noopener noreferrer">GETMENTOR.DEV</a></li>
         </ul>
 
-        <p class="contact__note">AVG. RESPONSE TIME: &lt; 48H · OPEN TO PROJECTS, MENTORING &amp; GOOD COFFEE</p>
+        <p class="contact__note">
+          ТВЕРЬ · УДАЛЁННО · ГОТОВ К РЕДКИМ КОМАНДИРОВКАМ<br>
+          ПРЕДПОЧИТАЕМЫЙ СПОСОБ СВЯЗИ — EMAIL · <a href="tel:+79961344643">+7 996 134-46-43</a>
+        </p>
       </div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="wrap footer__inner">
-      <p>© <span id="year">2026</span> ALEX21 · ALL PIXELS RESERVED</p>
-      <p>MADE WITH ♥, OPENCODE &amp; CLEAN CODE · <a href="#top">▲ TOP</a></p>
+      <p>© <span id="year">2026</span> АЛЕКСЕЙ БОНИН · ALL PIXELS RESERVED</p>
+      <p>СДЕЛАНО С ♥, КОФЕ И ЧИСТЫМ КОДОМ · <a href="#top">▲ НАВЕРХ</a></p>
     </div>
   </footer>
 
