@@ -51,8 +51,16 @@
     avatarEl.appendChild(frag);
   }
 
+  /* ---------- Localization helpers ---------- */
+  const t = (key, fallback) => {
+    const api = window.SiteI18n;
+    if (!api) return fallback;
+    const value = api.t(key);
+    return value == null ? fallback : value;
+  };
+
   /* ---------- Role typewriter ---------- */
-  const roles = [
+  const fallbackRoles = [
     'DATA ENGINEER',
     'DWH НА CLICKHOUSE',
     'ETL / ELT ИНЖЕНЕР',
@@ -60,58 +68,90 @@
     'НАСТАВНИК'
   ];
   const roleEl = $('#roleText');
+  let roles = fallbackRoles;
+  let roleTimer = null;
+  let roleGeneration = 0;
 
-  if (roleEl) {
+  const stopRoles = () => {
+    if (roleTimer) clearTimeout(roleTimer);
+    roleTimer = null;
+    roleGeneration += 1;
+  };
+
+  const startRoles = () => {
+    stopRoles();
+    if (!roleEl) return;
+
+    const fromDict = t('roles', fallbackRoles);
+    roles = Array.isArray(fromDict) && fromDict.length ? fromDict : fallbackRoles;
+    const generation = roleGeneration;
+
     if (reduceMotion) {
       roleEl.textContent = roles[0];
-    } else {
-      let roleIndex = 0;
-      let charIndex = 0;
-      let deleting = false;
-
-      const tick = () => {
-        const word = roles[roleIndex];
-
-        if (!deleting) {
-          charIndex += 1;
-          roleEl.textContent = word.slice(0, charIndex);
-          if (charIndex === word.length) {
-            deleting = true;
-            setTimeout(tick, 1700);
-          } else {
-            setTimeout(tick, 70 + Math.random() * 40);
-          }
-        } else {
-          charIndex -= 1;
-          roleEl.textContent = word.slice(0, charIndex);
-          if (charIndex === 0) {
-            deleting = false;
-            roleIndex = (roleIndex + 1) % roles.length;
-            setTimeout(tick, 320);
-          } else {
-            setTimeout(tick, 32);
-          }
-        }
-      };
-
-      setTimeout(tick, 550);
+      return;
     }
-  }
+
+    let roleIndex = 0;
+    let charIndex = 0;
+    let deleting = false;
+    roleEl.textContent = '';
+
+    const tick = () => {
+      if (generation !== roleGeneration) return;
+      const word = roles[roleIndex];
+
+      if (!deleting) {
+        charIndex += 1;
+        roleEl.textContent = word.slice(0, charIndex);
+        if (charIndex === word.length) {
+          deleting = true;
+          roleTimer = setTimeout(tick, 1700);
+        } else {
+          roleTimer = setTimeout(tick, 70 + Math.random() * 40);
+        }
+      } else {
+        charIndex -= 1;
+        roleEl.textContent = word.slice(0, charIndex);
+        if (charIndex === 0) {
+          deleting = false;
+          roleIndex = (roleIndex + 1) % roles.length;
+          roleTimer = setTimeout(tick, 320);
+        } else {
+          roleTimer = setTimeout(tick, 32);
+        }
+      }
+    };
+
+    roleTimer = setTimeout(tick, 550);
+  };
+
+  startRoles();
 
   /* ---------- Mobile navigation ---------- */
   const navToggle = $('#navToggle');
   const nav = $('#siteNav');
 
+  const syncMenuLabel = () => {
+    if (!navToggle) return;
+    const open = Boolean(nav && nav.classList.contains('is-open'));
+    navToggle.setAttribute(
+      'aria-label',
+      t(open ? 'a11y.menuClose' : 'a11y.menuOpen', open ? 'Закрыть меню' : 'Открыть меню')
+    );
+  };
+
   const closeNav = () => {
     if (!nav || !navToggle) return;
     nav.classList.remove('is-open');
     navToggle.setAttribute('aria-expanded', 'false');
+    syncMenuLabel();
   };
 
   if (navToggle && nav) {
     navToggle.addEventListener('click', () => {
       const open = nav.classList.toggle('is-open');
       navToggle.setAttribute('aria-expanded', String(open));
+      syncMenuLabel();
     });
 
     $$('a', nav).forEach((link) => link.addEventListener('click', closeNav));
@@ -270,7 +310,7 @@
         helper.remove();
       }
 
-      showToast(copied ? 'EMAIL СКОПИРОВАН В БУФЕР!' : `EMAIL: ${email}`);
+      showToast(copied ? t('toast.copied', 'EMAIL СКОПИРОВАН В БУФЕР!') : `EMAIL: ${email}`);
     });
   }
 
@@ -325,7 +365,11 @@
       if (konamiIndex === KONAMI.length) {
         konamiIndex = 0;
         const active = document.body.classList.toggle('cheat');
-        showToast(active ? 'ЧИТ-КОД АКТИВИРОВАН: РАДУЖНЫЙ РЕЖИМ' : 'ЧИТ-КОД ВЫКЛЮЧЕН');
+        showToast(
+          active
+            ? t('toast.cheatOn', 'ЧИТ-КОД АКТИВИРОВАН: РАДУЖНЫЙ РЕЖИМ')
+            : t('toast.cheatOff', 'ЧИТ-КОД ВЫКЛЮЧЕН')
+        );
       }
     } else {
       konamiIndex = key === KONAMI[0] ? 1 : 0;
@@ -335,4 +379,10 @@
   /* ---------- Footer year ---------- */
   const yearEl = $('#year');
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+  /* ---------- Language switch ---------- */
+  document.addEventListener('languagechange', () => {
+    syncMenuLabel();
+    startRoles();
+  });
 })();
